@@ -1,3 +1,4 @@
+import { Analytics } from "@vercel/analytics/next"
 import { Sparkles, Shield, Gift, Zap } from 'lucide-react';
 import { useState, useEffect } from 'react';
 
